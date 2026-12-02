@@ -18,6 +18,7 @@ filters:
   - ajustes-citeproc.lua
 
 template: pandoc.tex
+top-level-division: section
 syntax-highlighting: idiomatic
 
 metadata-files:
@@ -29,3 +30,6 @@ metadata-files:
 # https://github.com/carlos-llamedo/entorno-latex
 metadata:
   fontfamily: temas
+
+variables:
+  documentclass: book

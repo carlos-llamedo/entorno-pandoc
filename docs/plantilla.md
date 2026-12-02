@@ -56,7 +56,7 @@ Si `pdfstandard` está declarado, la plantilla emite `\DocumentMetadata{…}` co
 | `classoption` | lista | — | pandoc |
 | `geometry` | lista | la del estilo | pandoc |
 
-Pandoc usa `book` si `top-level-division` es `chapter` (como en los preajustes) y `article` en otro caso. `memoria` requiere `book`. `papersize` acepta los nombres de papel de la clase sin el sufijo `paper`: `a4`, `letter`, `a5`, `b5`. `classoption` admite cualquier opción de la clase, como `oneside` u `openright`.
+Pandoc usa `book` si `top-level-division` es `chapter` (como en los preajustes) y `article` en otro caso. `memoria` y `temas` requieren `book`. `papersize` acepta los nombres de papel de la clase sin el sufijo `paper`: `a4`, `letter`, `a5`, `b5`. `classoption` admite cualquier opción de la clase, como `oneside` u `openright`.
 
 `fontsize` y `papersize` son opciones de la clase, que se carga antes que el estilo. El estilo puede cambiarlas después: `memoria` y `temas` fijan siempre 12pt (con `scrextend`) y A4 (con `geometry`), así que con ellos estas variables no tienen efecto.
 
@@ -267,7 +267,7 @@ Pandoc carga el paquete de estilo (`fontfamily`) después de la clase y de `unic
 
 | Nombre | Variable | Uso |
 |---|---|---|
-| entorno `abstract` | `abstract` | Resumen (las clases `article` y `report` ya lo traen) |
+| entorno `abstract` | `abstract` | Resumen (las clases `article` y `report` ya lo traen; con `book`, lo define el estilo) |
 | `\keywords{…}` | `keywords` | Palabras clave, dentro de `abstract` (opcional: si el estilo no lo define, la plantilla pone un párrafo con `\keywordsname`) |
 | `\thanks{…}` | `thanks` | Agradecimientos (opcional: si el estilo no lo cambia, es la nota al pie de LaTeX en el título) |
 | `\subtitle{…}` | `subtitle` | Subtítulo (opcional: si el estilo no lo define, Pandoc pone el suyo) |

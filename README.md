@@ -220,7 +220,7 @@ El directorio [`defaults/`](defaults/) contiene archivos preconfigurados para ta
 Los preajustes `memoria`, `temas` y `biblio` fijan su estilo (`fontfamily`) y dependen de [entorno-latex](https://github.com/carlos-llamedo/entorno-latex).
 
 - [`memoria.yaml`](defaults/memoria.yaml). La opción por defecto: toma un documento Markdown, lo convierte a LaTeX y lo compila con LuaTeX para convertirlo en un PDF.
-- [`temas.yaml`](defaults/temas.yaml). Clase `article`, estilo [`temas.sty`](https://github.com/carlos-llamedo/entorno-latex/blob/main/temas.sty), título e índice en la primera página y encabezados de nivel 1 seguidos.
+- [`temas.yaml`](defaults/temas.yaml). Clase `book` con `top-level-division: section`, estilo [`temas.sty`](https://github.com/carlos-llamedo/entorno-latex/blob/main/temas.sty), título e índice en la primera página y encabezados de nivel 1 seguidos.
 - [`latex.yaml`](defaults/latex.yaml) convierte el documento Markdown en un `.tex` con la plantilla `pandoc.tex`, sin compilarlo y sin ningún estilo: LaTeX estándar, que compila con cualquier distribución TeX y sirve de punto de partida para otra clase o estilo.
 - [`biblio.yaml`](defaults/biblio.yaml) toma un archivo de bibliografía (BibLaTeX, CSL JSON, etc.) y lo formatea en un PDF a partir de `pandoc.tex`. El estilo usado es _Chicago_ autor-fecha. No soporta bibliografías en formato CSL YAML.
 - [`notas.yaml`](defaults/notas.yaml). Ocasionalmente es útil saber cómo formatea `citeproc` una referencia, sobre todo en nota. Este preajuste no genera ningún archivo, sino que está pensada para devolver en Markdown cómo se formatea una cita en estilo _Chicago_ notas-bibliografía[^16].
